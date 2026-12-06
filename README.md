@@ -112,6 +112,6 @@ ZikPop is a multiplayer music trivia game where a host creates a session for up 
 
 </p>
 
-https://github.com/user-attachments/assets/2c6b3caa-68e7-4798-a606-6c480d4de780
+https://github.com/user-attachments/assets/58140ef3-cf5b-4e0e-a75d-ec8acb58590b
 
 ---
