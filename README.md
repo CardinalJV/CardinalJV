@@ -71,29 +71,6 @@ Follow me on Linkedin: **https://www.linkedin.com/in/jessy-viranaiken-72351623b/
 
 <div align="center">
   
-### [Phisios](https://github.com/CardinalJV/Phisios)
-
-</div>
-
-<p align="center">
-
-<img src="https://github.com/CardinalJV/Phisios/blob/main/Phisios-Icon.png?raw=true" alt="Logo" width="137">
-  
-  <p align="center">
-    <a href="https://apps.apple.com/fr/app/phisios/id6774389571?l=en-GB">
-      <img src="https://raw.githubusercontent.com/CardinalJV/CardinalJV/main/black.svg" alt="AppStore Badge">
-    </a>
-  </p>
-
-  Sports game that shows physics behind sports
-</p>
-
-https://github.com/user-attachments/assets/f9f2caac-61bc-4d10-8b6a-b940ff122f94
-
----
-
-<div align="center">
-  
 ### [ZikPop](https://github.com/CardinalJV/ZikPop)
 
 </div>
@@ -115,5 +92,28 @@ ZikPop is a multiplayer music trivia game where a host creates a session for up 
 </p>
 
 https://github.com/user-attachments/assets/58140ef3-cf5b-4e0e-a75d-ec8acb58590b
+
+---
+
+<div align="center">
+  
+### [Phisios](https://github.com/CardinalJV/Phisios)
+
+</div>
+
+<p align="center">
+
+<img src="https://github.com/CardinalJV/Phisios/blob/main/Phisios-Icon.png?raw=true" alt="Logo" width="137">
+  
+  <p align="center">
+    <a href="https://apps.apple.com/fr/app/phisios/id6774389571?l=en-GB">
+      <img src="https://raw.githubusercontent.com/CardinalJV/CardinalJV/main/black.svg" alt="AppStore Badge">
+    </a>
+  </p>
+
+  Sports game that shows physics behind sports
+</p>
+
+https://github.com/user-attachments/assets/f9f2caac-61bc-4d10-8b6a-b940ff122f94
 
 ---
